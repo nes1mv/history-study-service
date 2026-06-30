@@ -36,8 +36,6 @@ if (!$account) {
     die("Личный кабинет пользователя не найден");
 }
 
-/* ---------------- ВОПРОСЫ ---------------- */
-
 $questionsResult = $conn->query("
     SELECT *
     FROM Qestions
@@ -55,7 +53,6 @@ if (count($questions) == 0) {
     die("Вопросы для викторины не найдены");
 }
 
-/* ---------------- ИНИЦИАЛИЗАЦИЯ ---------------- */
 
 if (!isset($_SESSION['quiz_1_index'])) {
     $_SESSION['quiz_1_index'] = 0;

@@ -12,7 +12,6 @@ if (isset($_POST['add_bookmark'])) {
 
     $login = $conn->real_escape_string($_SESSION['user']);
 
-    // Ищем пользователя
     $userResult = $conn->query("
         SELECT ID_Users
         FROM Users
@@ -32,7 +31,6 @@ if (isset($_POST['add_bookmark'])) {
 
     $userId = (int)$user['ID_Users'];
 
-    // Ищем личный кабинет
     $accountResult = $conn->query("
         SELECT *
         FROM Personal_account
@@ -56,7 +54,6 @@ if (isset($_POST['add_bookmark'])) {
     $personLink = "personalities7.php";
     $person = $personName . "|" . $personLink;
 
-    // Проверяем, нет ли уже такой закладки
     $bookmarkArray = [];
 
     if (!empty($bookmarks)) {

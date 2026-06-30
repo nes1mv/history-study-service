@@ -36,8 +36,6 @@ if (!$account) {
     die("Личный кабинет пользователя не найден");
 }
 
-/* ---------------- ВОПРОСЫ ---------------- */
-
 $questionsResult = $conn->query("
     SELECT *
     FROM Qestions
@@ -55,7 +53,6 @@ if (count($questions) == 0) {
     die("Вопросы для викторины не найдены");
 }
 
-/* ---------------- ИНИЦИАЛИЗАЦИЯ ---------------- */
 
 if (!isset($_SESSION['quiz_2_index'])) {
     $_SESSION['quiz_2_index'] = 0;
@@ -63,8 +60,6 @@ if (!isset($_SESSION['quiz_2_index'])) {
 }
 
 $currentIndex = $_SESSION['quiz_2_index'];
-
-/* ---------------- КОНЕЦ ВИКТОРИНЫ ---------------- */
 
 if ($currentIndex >= count($questions)) {
 
@@ -118,8 +113,6 @@ if ($currentIndex >= count($questions)) {
     header("Location: quiz_result.php");
     exit();
 }
-
-/* ---------------- ТЕКУЩИЙ ВОПРОС ---------------- */
 
 $currentQuestion = $questions[$currentIndex];
 
