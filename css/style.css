@@ -1,0 +1,1563 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #6A5854;
+  color: #E8D7CF;
+  font-family: "Ysabeau Infant";
+}
+body header {
+  background-color: #957D75;
+  border-radius: 1.5vw;
+  height: 9vh;
+  width: 88vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 2vh auto;
+}
+body header .logo {
+  margin-left: 1vw;
+}
+body header .logo img {
+  width: 4vw;
+  margin-top: 1vh;
+}
+body header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1vw;
+  margin-right: 34vw;
+}
+body header nav ul a {
+  text-decoration: none;
+  color: #E8D7CF;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body header .heder-right {
+  display: flex;
+  gap: 1vw;
+  list-style: none;
+  align-items: center;
+}
+body header .heder-right li a {
+  text-decoration: none;
+  color: #E8D7CF;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body header .heder-right .buttons {
+  margin-right: 2vw;
+}
+body header .heder-right .buttons a {
+  text-decoration: none;
+  color: black;
+}
+body header .heder-right .buttons .btn-light {
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body .quiz-result-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body .quiz-result-page .result-card {
+  width: 40vw;
+  height: 20vw;
+  padding: 3vw;
+  border-radius: 2vw;
+  background-color: #957D75;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+body .quiz-result-page .result-title {
+  font-size: 2.5vw;
+  color: #ffffff;
+  margin-bottom: 2vh;
+  font-family: "Ysabeau Infant";
+}
+body .quiz-result-page .result-score {
+  font-size: 1.5vw;
+  color: white;
+  margin-bottom: 4vh;
+  font-family: "Ysabeau Infant";
+}
+body .quiz-result-page .result-score span {
+  color: white;
+  font-weight: 700;
+  font-size: 2vw;
+  font-family: "Ysabeau Infant";
+}
+body .quiz-result-page .result-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  font-family: "Ysabeau Infant";
+  background-color: #6A5854;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  background-color: rgba(255, 255, 255, 0.059);
+}
+body main .ooopss {
+  text-align: center;
+  align-items: center;
+  margin: 25vh 0 auto;
+}
+body main .ooopss img {
+  width: 20vw;
+}
+body main .ooopss p {
+  font-family: "Ysabeau Infant";
+  font-size: 1.6vw;
+  color: white;
+  font-weight: 200;
+}
+body main .block-one .content {
+  text-align: center;
+  align-items: center;
+}
+body main .block-one .content .description {
+  position: absolute;
+}
+body main .block-one .content .description h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 5vw;
+  text-align: center;
+  font-weight: 200;
+  margin-top: 7vh;
+  letter-spacing: 1vw;
+}
+body main .block-one .content .description p {
+  font-family: "Ysabeau Infant";
+  font-size: 1.6vw;
+  text-align: center;
+  margin: 0 auto;
+  width: 70%;
+}
+body main .block-one .content img {
+  width: 88vw;
+}
+body main .block-twos {
+  margin-top: 3vh;
+}
+body main .block-twos .chronicle {
+  text-align: center;
+}
+body main .block-twos .chronicle h2 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.5vw;
+  text-align: center;
+  font-weight: 200;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .block-twos .chronicle .data {
+  margin-top: 2vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vw;
+}
+body main .block-twos .chronicle .data img {
+  width: 1.3vw;
+}
+body main .block-twos .chronicle .data p {
+  font-size: 1.3vw;
+  color: white;
+}
+body main .block-twos .events {
+  margin-top: 5vh;
+  display: flex;
+  gap: 1vw;
+}
+body main .block-twos .events .card-one {
+  display: flex;
+  margin-left: 5vw;
+  background-color: rgba(255, 255, 255, 0.1254901961);
+  width: 44vw;
+  height: 43vh;
+  border-radius: 1vw;
+  border-color: rgba(255, 255, 255, 0.425);
+  border-style: solid;
+  border-width: 0.15vw;
+  padding-top: 3.5vh;
+}
+body main .block-twos .events .card-one img {
+  width: 22.7vw;
+  margin-left: 1.5vw;
+}
+body main .block-twos .events .card-one .description {
+  margin-left: 1vw;
+}
+body main .block-twos .events .card-one .description .year {
+  color: white;
+  font-size: 0.8vw;
+}
+body main .block-twos .events .card-one .description h3 {
+  color: white;
+  font-size: 1.2vw;
+  font-weight: 300;
+}
+body main .block-twos .events .card-one .description p {
+  color: white;
+  margin-top: 1vh;
+  font-size: 0.9vw;
+}
+body main .block-twos .events .card-one .description .btn-light {
+  margin-top: 8vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .block-twos .events .card-one .description .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .block-twos .events .card-two {
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.1254901961);
+  width: 44vw;
+  height: 43vh;
+  border-radius: 1vw;
+  border-color: rgba(255, 255, 255, 0.425);
+  border-style: solid;
+  border-width: 0.15vw;
+  padding-top: 3.5vh;
+  margin-left: 1vw;
+  margin-left: 0;
+  box-sizing: border-box;
+}
+body main .block-twos .events .card-two img {
+  width: 22.7vw;
+  margin-left: 1vw;
+}
+body main .block-twos .events .card-two .description {
+  text-align: right;
+}
+body main .block-twos .events .card-two .description .year {
+  color: white;
+  font-size: 0.8vw;
+}
+body main .block-twos .events .card-two .description h3 {
+  color: white;
+  font-size: 1.2vw;
+  font-weight: 300;
+}
+body main .block-twos .events .card-two .description p {
+  color: white;
+  margin-top: 1vh;
+  font-size: 0.9vw;
+}
+body main .block-twos .events .card-two .description .btn-light {
+  margin-top: 6vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .block-twos .events .card-two .description .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .block-threes {
+  margin-top: 8vh;
+}
+body main .block-threes .news-title {
+  text-align: center;
+}
+body main .block-threes .news-title h2 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.5vw;
+  font-weight: 200;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .block-threes .news {
+  margin-top: 5vh;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2vw;
+}
+body main .block-threes .news-card {
+  width: 42vw;
+  background: rgba(255, 255, 255, 0.1254901961);
+  border-radius: 1vw;
+  border: 0.15vw solid rgba(255, 255, 255, 0.35);
+  overflow: hidden;
+}
+body main .block-threes .news-image img {
+  width: 100%;
+  height: 28vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body main .block-threes .news-description {
+  padding: 1.5vw;
+}
+body main .block-threes .news-description .date {
+  color: #d7d7d7;
+  font-size: 0.8vw;
+}
+body main .block-threes .news-description h3 {
+  color: white;
+  font-size: 1.2vw;
+  font-weight: 300;
+  margin-top: 1vh;
+}
+body main .block-threes .news-description p {
+  color: white;
+  font-size: 0.9vw;
+  margin-top: 1vh;
+  line-height: 1.5;
+}
+body main .block-threes .news-description .btn-light {
+  margin-top: 2vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .block-threes .news-description .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .block-four {
+  width: 88vw;
+  height: 95vh;
+  margin: 10vh auto;
+  border-radius: 1.5vw;
+  position: relative;
+  overflow: hidden;
+}
+body main .block-four .background-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 1;
+}
+body main .block-four .content {
+  text-align: center;
+  margin-top: 10vh;
+  position: relative;
+  z-index: 2;
+}
+body main .block-four .content h3 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.5vw;
+  font-weight: 600;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .block-four .content .description-top {
+  width: 50vw;
+  margin: 3vh auto 0;
+  color: white;
+  font-size: 1.7vw;
+}
+body main .block-four .content .description-bottom {
+  width: 65vw;
+  margin: 10vh auto 0;
+  color: white;
+  font-size: 1.7vw;
+}
+body main .block-four .content .btn-light {
+  margin-top: 4vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .block-four .content .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .block-four .categories {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  bottom: 0;
+  background-color: #957D75;
+  border-radius: 1.5vw;
+  padding: 1vw 2vw;
+  display: flex;
+  justify-content: space-between;
+}
+body main .block-four .categories .category-card {
+  width: 23%;
+  display: flex;
+  gap: 1vw;
+  align-items: center;
+}
+body main .block-four .categories .category-card img {
+  width: 3.5vw;
+  height: 3.5vw;
+  border-radius: 50%;
+}
+body main .block-four .categories .category-card .text h4 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  color: black;
+}
+body main .block-four .categories .category-card .text p {
+  margin-top: 0.5vh;
+  font-size: 0.8vw;
+  color: black;
+}
+body main .articles {
+  margin: 5vh 6vw auto;
+}
+body main .articles h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .articles .nav {
+  margin-top: 3vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body main .articles .nav .navigations {
+  display: flex;
+  justify-content: center;
+  gap: 3vw;
+  flex-wrap: wrap;
+}
+body main .articles .nav .navigations .btn-light {
+  margin-top: 3vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 1vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .articles .nav .navigations .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .articles .line {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 6vh;
+  gap: 6vw;
+}
+body main .articles .line .cards {
+  align-items: center;
+  width: 40vw;
+}
+body main .articles .line .cards img {
+  width: 43vw;
+}
+body main .articles .line .cards .card h3 {
+  font-size: 1.8vw;
+  font-weight: 600;
+  color: white;
+}
+body main .articles .line .cards .card p {
+  font-size: 1vw;
+  color: white;
+  font-weight: 200;
+}
+body main .articles .line .cards .card .description {
+  font-size: 1.2vw;
+  margin-top: 1vh;
+}
+body main .block-one {
+  margin: 5vh 6vw;
+}
+body main .block-one .period-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4vw;
+}
+body main .block-one .period-content .text-block {
+  width: 70%;
+}
+body main .block-one .period-content .text-block h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .block-one .period-content .text-block .years {
+  margin-top: 1vh;
+  color: white;
+  font-size: 1vw;
+  font-weight: 300;
+}
+body main .block-one .period-content .text-block p {
+  margin-top: 2vh;
+  color: white;
+  font-size: 1.25vw;
+  font-weight: 200;
+}
+body main .block-one .period-content .text-block .divider {
+  width: 18vw;
+  margin-top: 1vh;
+}
+body main .block-one .period-content .images-block {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+body main .block-one .period-content .images-block .main-image {
+  width: 100%;
+  height: 50vh;
+}
+body main .block-one .period-content .images-block .second-image {
+  width: 80%;
+  height: 18vh;
+  margin-left: auto;
+}
+body main .block-two {
+  margin: 10vh 6vw;
+}
+body main .block-two h3 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+  text-align: center;
+}
+body main .block-two .cardss {
+  margin-top: 5vh;
+  display: flex;
+  gap: 7.5vw;
+}
+body main .block-two .cardss .century img {
+  width: 24vw;
+}
+body main .block-two .cardss .century .card h4 {
+  color: white;
+  font-size: 1.6vw;
+  font-weight: 600;
+}
+body main .block-two .cardss .century .card .description {
+  color: white;
+  font-size: 1.2vw;
+  font-weight: 300;
+  width: 24vw;
+}
+body main .entrance {
+  width: 53vw;
+  background-color: #957D75;
+  border-radius: 1vw;
+  text-align: center;
+  align-items: center;
+  display: grid;
+  margin: 5vw auto;
+}
+body main .entrance h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 3vw;
+  font-weight: 200;
+  margin-top: 3vh;
+  color: white;
+  letter-spacing: 0.4vw;
+}
+body main .entrance .error {
+  color: #ff8d8d;
+  margin: 1vh 0;
+  font-size: 0.9vw;
+  text-align: center;
+}
+body main .entrance input {
+  width: 75%;
+  padding: 0.7vw 0.9vw;
+  border-radius: 0.8vw;
+  border: none;
+  margin-top: 2vh;
+  font-size: 1vw;
+  margin: 1vw auto;
+  font-family: "Ysabeau Infant";
+  background-color: #E8D7CF;
+}
+body main .entrance .btn-light {
+  width: 30%;
+  margin: 1vw auto;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .entrance .btn-light a {
+  color: black;
+  text-decoration: none;
+}
+body main .entrance p {
+  color: #4a3e3a;
+  font-size: 1.1vw;
+  margin-top: 2vh;
+}
+body main .block-one {
+  margin: 5vh 6vw;
+}
+body main .block-one h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 3vw;
+  font-weight: 200;
+  margin-top: 3vh;
+  color: white;
+  letter-spacing: 1vw;
+}
+body main .block-one .year {
+  color: white;
+  font-size: 1vw;
+  font-weight: 300;
+}
+body main .block-one .location {
+  display: flex;
+}
+body main .block-one .location .images-block {
+  margin-top: 2vh;
+  width: 50%;
+  display: flex;
+  gap: 5vh;
+}
+body main .block-one .location .images-block .main-image {
+  width: 50vw;
+  height: 72vh;
+}
+body main .block-one .location .images-block .second-image {
+  width: 100%;
+  height: 60vh;
+  margin-top: 12vh;
+}
+body main .block-one .location .text-block {
+  width: 50%;
+  margin-left: 13vw;
+}
+body main .block-one .location .text-block p {
+  margin-top: 2vh;
+  color: white;
+  font-size: 1.25vw;
+  font-weight: 200;
+}
+body main .block-twoo {
+  width: 62vw;
+  margin: 10vh auto;
+  padding: 1.5vw;
+  background-color: #957D75;
+  border-radius: 1vw;
+}
+body main .block-twoo h2 {
+  text-align: center;
+  color: white;
+  font-size: 2.2vw;
+  font-weight: 500;
+  margin-bottom: 4vh;
+}
+body main .block-twoo .civilizations-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+  margin-bottom: 3vh;
+}
+body main .block-twoo .divider {
+  height: 17vh;
+  width: auto;
+  margin-top: 10vh;
+  margin-left: 2vw;
+}
+body main .block-twoo .civilization-card {
+  width: 13vw;
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+body main .block-twoo .civilization-card .title {
+  display: flex;
+  align-items: center;
+  gap: 0.8vw;
+  background-color: #E8DDD8;
+  border-radius: 2vw;
+  padding: 0.8vw 1vw;
+  width: 15vw;
+}
+body main .block-twoo .civilization-card .title span {
+  width: 1.8vw;
+  height: 1.8vw;
+  border-radius: 50%;
+  background-color: #7A6761;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9vw;
+  flex-shrink: 0;
+}
+body main .block-twoo .civilization-card .title p {
+  font-size: 1vw;
+  color: black;
+  font-weight: 500;
+}
+body main .block-twoo .civilization-card img {
+  width: 11vw;
+  height: 16vh;
+  margin-left: 2vw;
+}
+body main .block-three {
+  margin: 5vh 6vw;
+  display: flex;
+  gap: 2vw;
+}
+body main .block-three .text-block {
+  width: 70%;
+}
+body main .block-three .text-block p {
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 300;
+  margin-top: 2vh;
+}
+body main .block-three .images-block img {
+  width: 42vw;
+}
+body main .periods {
+  margin-top: 5vh;
+  margin-left: 6vw;
+  margin-right: 6vw;
+}
+body main .periods h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+}
+body main .periods .line-one {
+  display: flex;
+  gap: 5vw;
+}
+body main .periods .line-one .period {
+  margin-top: 5vh;
+}
+body main .periods .line-one .period img {
+  width: 25vw;
+}
+body main .periods .line-one .card h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.8vw;
+  color: white;
+  font-weight: 500;
+}
+body main .periods .line-one .card p {
+  font-family: "Ysabeau Infant";
+  font-size: 1vw;
+  color: white;
+  font-weight: 100;
+}
+body main .periods .line-one .card .description {
+  margin-top: 1vh;
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+  margin-bottom: 3vh;
+}
+body main .periods .line-one .card .btn-light {
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  padding: 0.6vw 9.5vw;
+  color: black;
+  text-decoration: none;
+}
+body main .periods .line-two {
+  margin-top: 10vh;
+  display: flex;
+  gap: 2vw;
+  margin-left: 13vw;
+  margin-right: 13vw;
+}
+body main .periods .line-two .period img {
+  width: 30vw;
+}
+body main .periods .line-two .card h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.8vw;
+  color: white;
+  font-weight: 500;
+}
+body main .periods .line-two .card p {
+  font-family: "Ysabeau Infant";
+  font-size: 1vw;
+  color: white;
+  font-weight: 100;
+}
+body main .periods .line-two .card .description {
+  margin-top: 1vh;
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+  margin-bottom: 3vh;
+}
+body main .periods .line-two .card .btn-light {
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  padding: 0.6vw 12vw;
+  text-decoration: none;
+}
+body main .personalities {
+  margin-top: 5vh;
+}
+body main .personalities h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+  margin-left: 6vw;
+}
+body main .personalities .nav {
+  margin-top: 3vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body main .personalities .nav .navigations {
+  display: flex;
+  justify-content: center;
+  gap: 3vw;
+  flex-wrap: wrap;
+}
+body main .personalities .nav .navigations .btn-light {
+  margin-top: 3vh;
+  text-decoration: none;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 1vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .personalities .nav .navigations .btn-light a {
+  text-decoration: none;
+  color: black;
+}
+body main .personalities .line {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 6vh;
+  padding: 0 6vw;
+  gap: 6vw;
+}
+body main .personalities .line .period {
+  width: 25vw;
+  align-items: center;
+  margin-right: 1vw;
+}
+body main .personalities .line .period img {
+  width: 24vw;
+}
+body main .personalities .line .period .card h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.8vw;
+  font-weight: 500;
+  cursor: pointer;
+}
+body main .personalities .line .period .card h3 a {
+  text-decoration: none;
+  color: white;
+}
+body main .personalities .line .period .card p {
+  font-family: "Ysabeau Infant";
+  font-size: 1vw;
+  color: white;
+  font-weight: 100;
+}
+body main .personalities .line .period .card .description {
+  margin-top: 1vh;
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+}
+body main .persona {
+  margin: 5vh 6vw;
+}
+body main .persona h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+}
+body main .persona .block-about-the-person {
+  margin-top: 3vh;
+  display: flex;
+}
+body main .persona .block-about-the-person img {
+  width: 30vw;
+}
+body main .persona .block-about-the-person .opisanie {
+  margin-left: 1vw;
+  width: 40vw;
+}
+body main .persona .block-about-the-person .opisanie h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 2vw;
+  color: white;
+  font-weight: 500;
+}
+body main .persona .block-about-the-person .opisanie p {
+  font-family: "Ysabeau Infant";
+  font-size: 1vw;
+  color: white;
+  font-weight: 200;
+  margin-top: 1vh;
+}
+body main .persona .block-about-the-person .opisanie .who {
+  font-family: "Ysabeau Infant";
+  font-size: 1.3vw;
+  color: white;
+  font-weight: 200;
+}
+body main .persona .block-about-the-person .opisanie .btn-light {
+  margin-top: 3vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .block-opisanie1 {
+  margin: 3vh 6vw;
+  background-color: #957D75;
+  border-radius: 1vw;
+  width: 87%;
+}
+body main .block-opisanie1 .ops h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 2vw;
+  color: white;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 2vh;
+}
+body main .block-opisanie1 .ops .text {
+  font-family: "Ysabeau Infant";
+  font-size: 1.4vw;
+  color: white;
+  font-weight: 200;
+  width: 90%;
+  margin: 1.2vh 4vw;
+  padding-bottom: 2vh;
+}
+body main .block-opisanie2 {
+  margin: 3vh 6vw;
+  background-color: rgba(255, 255, 255, 0.1490196078);
+  border-radius: 1vw;
+  width: 87%;
+}
+body main .block-opisanie2 .ops h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 2vw;
+  color: white;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 2vh;
+}
+body main .block-opisanie2 .ops .text {
+  font-family: "Ysabeau Infant";
+  font-size: 1.4vw;
+  color: white;
+  font-weight: 200;
+  width: 90%;
+  margin: 1.2vh 4vw;
+  padding-bottom: 2vh;
+}
+body main .block-opisanie3 {
+  margin: 3vh 6vw;
+  background-color: #957D75;
+  border-radius: 1vw;
+  width: 87%;
+}
+body main .block-opisanie3 .ops h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 2vw;
+  color: white;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 2vh;
+}
+body main .block-opisanie3 .ops .o-dostijenii h4 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.5vw;
+  color: white;
+  font-weight: 500;
+  padding-top: 2vh;
+  margin: 1.2vh 4vw;
+}
+body main .block-opisanie3 .ops .o-dostijenii .text {
+  font-family: "Ysabeau Infant";
+  font-size: 1.4vw;
+  color: white;
+  font-weight: 200;
+  width: 90%;
+  margin: 1.2vh 4vw;
+  padding-bottom: 2vh;
+}
+body main .quizzes {
+  margin-top: 5vh;
+}
+body main .quizzes h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2vw;
+  font-weight: 400;
+  letter-spacing: 0.5vw;
+  color: white;
+  margin-left: 6vw;
+}
+body main .quizzes .card {
+  display: flex;
+  margin-top: 5vh;
+  text-align: center;
+  margin-left: 6vw;
+  gap: 9vw;
+}
+body main .quizzes .card .quizz-one {
+  background-color: #957D75;
+  border-radius: 1vw;
+  width: 23vw;
+}
+body main .quizzes .card .quizz-one img {
+  width: 20vw;
+  margin-top: 3vh;
+}
+body main .quizzes .card .quizz-one h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.3vw;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+body main .quizzes .card .quizz-one .description {
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+  width: 20vw;
+  margin: 1.5vh auto;
+}
+body main .quizzes .card .quizz-one .btn-light {
+  margin-top: 10vh;
+  margin-bottom: 3vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .quizzes .card .quizz-one .btn-light a {
+  color: black;
+  text-decoration: none;
+}
+body main .quizzes .card .quizz-two {
+  background-color: #957D75;
+  border-radius: 1vw;
+  width: 23vw;
+}
+body main .quizzes .card .quizz-two img {
+  width: 20vw;
+  margin-top: 3vh;
+}
+body main .quizzes .card .quizz-two h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.3vw;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+body main .quizzes .card .quizz-two .description {
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+  width: 20vw;
+  margin: 1.5vh auto;
+}
+body main .quizzes .card .quizz-two .btn-light {
+  margin-top: 10vh;
+  margin-bottom: 3vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .quizzes .card .quizz-two .btn-light a {
+  color: black;
+  text-decoration: none;
+}
+body main .quizzes .card .quizz-three {
+  background-color: #957D75;
+  border-radius: 1vw;
+  width: 23vw;
+}
+body main .quizzes .card .quizz-three img {
+  width: 20vw;
+  margin-top: 3vh;
+}
+body main .quizzes .card .quizz-three h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.3vw;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+body main .quizzes .card .quizz-three .description {
+  font-family: "Ysabeau Infant";
+  font-size: 1.2vw;
+  color: white;
+  font-weight: 200;
+  width: 20vw;
+  margin: 1.5vh auto;
+}
+body main .quizzes .card .quizz-three .btn-light {
+  margin-top: 10vh;
+  margin-bottom: 3vh;
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .quizzes .card .quizz-three .btn-light a {
+  color: black;
+  text-decoration: none;
+}
+body main .quiz-page {
+  width: 88vw;
+  margin: 6vh auto;
+}
+body main .quiz-page h3 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.4vw;
+  color: white;
+  letter-spacing: 0.5vw;
+  font-weight: 300;
+}
+body main .quiz-page .quiz-card {
+  width: 52vw;
+  margin: 7vh auto;
+  background-color: #957D75;
+  border-radius: 1vw;
+  padding: 4vh 4vw;
+  text-align: center;
+}
+body main .quiz-page .quiz-card h4 {
+  color: white;
+  font-size: 2vw;
+}
+body main .quiz-page .quiz-card .question {
+  margin: 3vh auto;
+  width: 80%;
+  color: white;
+  font-size: 1.2vw;
+}
+body main .quiz-page .quiz-card .answer-input {
+  width: 90%;
+  padding: 0.9vw 1.2vw;
+  border: none;
+  border-radius: 1vw;
+  background-color: #E8D7CF;
+  outline: none;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+}
+body main .quiz-page .quiz-card .buttons {
+  margin-top: 5vh;
+  display: flex;
+  justify-content: center;
+  gap: 1vw;
+}
+body main .quiz-page .quiz-card .btn-light {
+  background-color: #E8D7CF;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  width: 9vw;
+  height: 2.3vw;
+}
+body main .quiz-page .quiz-card .btn-dark {
+  background-color: #6A5854;
+  color: black;
+  cursor: pointer;
+  border-radius: 0.6vw;
+  padding: 0.5vw 0.8vw;
+  border: none;
+  text-align: center;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  width: 9vw;
+  height: 2.3vw;
+  text-decoration: none;
+}
+body main .quiz-page .quiz-card .attempts {
+  margin-top: 5vh;
+  color: white;
+  font-size: 1.3vw;
+}
+body main .quiz-page .quiz-card .back-btn {
+  margin-top: 5vh;
+}
+body main .quiz-page .quiz-card .back-btn a {
+  color: black;
+  text-decoration: none;
+}
+body main .maps {
+  margin: 5vh 6vw;
+}
+body main .maps h1 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.4vw;
+  color: white;
+  letter-spacing: 0.5vw;
+  font-weight: 300;
+}
+body main .maps .answer-input {
+  width: 100%;
+  padding: 1vw 1.2vw;
+  border: none;
+  border-radius: 0.8vw;
+  background-color: #E8D7CF;
+  outline: none;
+  font-size: 1vw;
+  font-family: "Ysabeau Infant";
+  margin-top: 1vh;
+}
+body main .maps .img-block {
+  margin-top: 5vh;
+}
+body main .maps .img-block .title h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.8vw;
+  color: white;
+  font-weight: 500;
+}
+body main .maps .img-block .imgs {
+  margin-top: 3vh;
+  display: flex;
+  gap: 2vw;
+}
+body main .maps .img-block .imgs img {
+  width: 100%;
+}
+body main .maps .img-block .imgs p {
+  font-size: 1.8vw;
+  color: #ffffff;
+}
+body main .data {
+  width: 88vw;
+  margin: 5vh auto;
+}
+body main .data h3 {
+  font-family: "Cormorant Garamond";
+  font-size: 2.4vw;
+  color: white;
+  letter-spacing: 0.5vw;
+  font-weight: 300;
+}
+body main .data .account {
+  margin-top: 4vh;
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  gap: 1vw;
+}
+body main .data .left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+body main .data .profile-card {
+  background-color: #957D75;
+  border-radius: 1.2vw;
+  padding: 2vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 33vh;
+}
+body main .data .profile-card .avatar {
+  width: 11vw;
+  height: 11vw;
+  background: #f2f2f2;
+  border-radius: 50%;
+}
+body main .data .profile-card .avatar img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+body main .data .profile-card .profile-info {
+  flex: 1;
+  margin-left: 2vw;
+}
+body main .data .profile-card .profile-info h4 {
+  font-size: 2vw;
+  margin-bottom: 2vh;
+  color: black;
+}
+body main .data .profile-card .profile-info p {
+  margin-top: 1.5vh;
+  font-size: 1.2vw;
+  color: #4f423d;
+}
+body main .data .profile-card .profile-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+body main .data .profile-card .profile-buttons .icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+body main .data .profile-card .profile-buttons .icon-btn img {
+  width: 2vw;
+}
+body main .data .tests-card {
+  background-color: #957D75;
+  border-radius: 1.2vw;
+  min-height: 38vh;
+  padding: 2vw;
+}
+body main .data .tests-card h4 {
+  font-size: 1.7vw;
+  color: black;
+}
+body main .data .tests-card h5 {
+  margin-top: 2vh;
+  font-size: 1.4vw;
+  color: black;
+}
+body main .data .tests-card p {
+  margin-top: 1vh;
+  font-size: 1.2vw;
+  color: #4f423d;
+}
+body main .data .right-block .admin-panel-btn {
+  width: 17vw;
+  height: 3vw;
+  background: rgba(255, 255, 255, 0.1450980392);
+  border-radius: 1vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  font-size: 1.2vw;
+}
+body main .data .right-block .bookmarks-card {
+  background-color: #957D75;
+  border-radius: 1.2vw;
+  min-height: 65vh;
+  padding: 2vw;
+  margin-top: 2vh;
+}
+body main .data .right-block .bookmarks-card h4 {
+  text-align: center;
+  font-size: 1.7vw;
+  color: black;
+}
+body main .data .right-block .bookmarks-card .bookmark-item {
+  text-decoration: none;
+}
+body main .data .right-block .bookmarks-card .bookmark-item h5 {
+  font-size: 1vw;
+  color: #4f423d;
+  text-align: center;
+  margin-top: 1vh;
+  font-family: "Ysabeau Infant";
+  font-weight: 500;
+}
+body main .data .right-block .bookmarks-card p {
+  font-size: 1vw;
+  color: #4f423d;
+  text-align: center;
+  margin-top: 1vh;
+}
+body footer {
+  margin-top: 20vh;
+  background-color: #957D75;
+}
+body footer .footer {
+  margin-left: 6vw;
+  margin-right: 6vw;
+  padding-top: 5vh;
+  padding-bottom: 7vh;
+  display: flex;
+}
+body footer .footer .logo h3 {
+  font-family: "Cormorant Garamond";
+  font-size: 1.8vw;
+  color: white;
+  font-weight: 200;
+  letter-spacing: 0.5vw;
+}
+body footer .footer .logo img {
+  width: 12vw;
+}
+body footer .footer .logo p {
+  color: white;
+  font-size: 0.8vw;
+}
+body footer .footer .our-social-networks {
+  margin-left: 8vw;
+}
+body footer .footer .our-social-networks h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.6vw;
+  color: white;
+  font-weight: 400;
+}
+body footer .footer .our-social-networks p {
+  font-style: italic;
+  font-size: 1vw;
+}
+body footer .footer .our-social-networks img {
+  margin-top: 1vh;
+  width: 2.5vw;
+  gap: 2vw;
+}
+body footer .footer .contacts {
+  margin-left: 8vw;
+}
+body footer .footer .contacts h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.6vw;
+  color: white;
+  font-weight: 400;
+}
+body footer .footer .contacts .nomber {
+  font-style: italic;
+  font-size: 1vw;
+}
+body footer .footer .contacts .mail {
+  font-style: italic;
+  font-size: 1vw;
+  margin-top: 1vh;
+}
+body footer .footer .contacts .address {
+  font-style: italic;
+  font-size: 1vw;
+  margin-top: 1vh;
+}
+body footer .footer .help {
+  margin-left: 8vw;
+}
+body footer .footer .help h3 {
+  font-family: "Ysabeau Infant";
+  font-size: 1.6vw;
+  color: white;
+  font-weight: 400;
+}
+body footer .footer .help .sslka {
+  font-style: italic;
+  font-size: 1vw;
+  margin-top: 1vh;
+}/*# sourceMappingURL=style.css.map */

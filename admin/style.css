@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Ysabeau+Infant:ital,wght@0,1..1000;1,1..1000&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#6A5854;
+    min-height:100vh;
+    font-family: "Ysabeau Infant";
+}
+
+.admin{
+    width:90vw;
+    margin:5vh auto;
+}
+
+h1{
+    color:white;
+    font-size:2.2vw;
+    font-weight:300;
+    letter-spacing:.4vw;
+    margin-bottom:6vh;
+    font-family: "Cormorant Garamond";
+}
+
+.backk-btn{
+    background-color: #E8D7CF;
+    color: black;
+    cursor: pointer;
+    border-radius: 1vw;
+    padding:1vw 4vw;
+    text-align: center;
+    font-size: 1vw;
+    font-family: "Ysabeau Infant";
+}
+
+h2{
+    color:white;
+    font-size:1.8vw;
+    font-weight:300;
+    margin-bottom:1vh;
+    font-family: "Ysabeau Infant";
+    margin-top: 7vh;
+}
+
+.section{
+    margin-bottom:6vh;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:1.5vw;
+}
+
+.card{
+    background:#957D75;
+    color:black;
+    text-decoration:none;
+    padding:2vw;
+    border-radius:1.2vw;
+    font-size:1.2vw;
+    text-align:center;
+    font-family: "Ysabeau Infant";
+}
+
+.view-card{
+    background:#7d6a63;
+}
+
+.top-panel{
+    margin: 2vw auto;
+}
+
+.back-btn{
+    background-color: #E8D7CF;
+    color: black;
+    cursor: pointer;
+    border-radius: 1vw;
+    padding:1vw 2vw;
+    border: none;
+    text-align: center;
+    font-size: 1vw;
+    font-family: "Ysabeau Infant";
+}
+
+a{
+    text-decoration: none;
+}
+
+.add-btn{
+    display:inline-block;
+    background-color: #E8D7CF;
+    color:black;
+    padding:1vw 2vw;
+    border-radius:1vw;
+    text-decoration:none;
+    margin-bottom:3vh;
+    font-family: "Ysabeau Infant";
+    font-size: 1vw;
+}
+
+.table-container{
+    overflow:auto;
+    background:#957D75;
+    border-radius:1.2vw;
+    padding:2vw;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    color:black;
+    font-size:1.2vw;
+    padding:1vw;
+    border-bottom:2px solid #000000;
+    text-align:left;
+    font-family: "Ysabeau Infant";
+}
+
+td{
+    padding:1vw;
+    border-bottom:1px solid rgba(0,0,0,.2);
+    font-size:1vw;
+    font-family: "Ysabeau Infant";
+}
+
+.actions{
+    display:flex;
+    gap:2vw;
+}
+
+.edit-btn,
+.delete-btn{
+    width: 10vw;
+    height: 5vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    border-radius:10px;
+    color: black;
+    font-family: "Ysabeau Infant";
+}
+
+.edit-btn{
+    background:#E8D7CF;
+}
+
+.delete-btn{
+    background:#6A5854;
+}
+
+.form-container{
+    width:90vw;
+    margin:5vh auto;
+}
+
+.form-card{
+    background:#957D75;
+    border-radius:1.2vw;
+    padding:3vw;
+}
+
+.form-card h1{
+    margin-bottom:3vh;
+    font-family: "Cormorant Garamond";
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:2vh;
+}
+
+.form-group label{
+    margin-bottom:1vh;
+    font-size:1vw;
+    color:black;
+    font-family: "Ysabeau Infant";
+}
+
+.form-group input,
+.form-group textarea{
+    padding:1vw;
+    border:none;
+    border-radius:1vw;
+    background:#f5f5f5;
+    font-size:1vw;
+    font-family: "Ysabeau Infant";
+}
+
+.form-group textarea{
+    resize:vertical;
+    min-height:200px;
+}
+
+.buttons{
+    display:flex;
+    gap:1vw;
+    margin-top:3vh;
+}
+
+.save-btn,
+.cancel-btn{
+    padding:1vw 2vw;
+    border:none;
+    border-radius:1vw;
+    cursor:pointer;
+    text-decoration:none;
+    font-size:1vw;
+    font-family: "Ysabeau Infant";
+}
+
+.save-btn{
+    background:#6A5854;
+    color:white;
+}
+
+
+.cancel-btn{
+    background:#d4c5bf;
+    color:black;
+}
